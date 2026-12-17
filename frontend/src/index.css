@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", sans-serif;
+  --font-mono: "DM Mono", monospace;
+  --color-ink: #1a2227;
+  --color-muted: #667178;
+  --color-line: #dfe5e6;
+  --color-paper: #f7f8f6;
+  --color-teal: #137f79;
+  --color-teal-soft: #e5f3f0;
+  --color-coral: #bf4c37;
+  --color-amber: #c77a16;
+}
+
+@layer base {
+  body {
+    @apply m-0 bg-paper font-sans text-ink antialiased;
+  }
+
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    @apply outline-2 outline-offset-2 outline-teal;
+  }
+}
